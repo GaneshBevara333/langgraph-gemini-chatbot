@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langchain-mcp-adapters
+langgraph
+langgraph-checkpoint-sqlite
+streamlit
+faiss-cpu
+pypdf
+ddgs
+aiosqlite
+requests
+python-dotenv

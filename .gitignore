@@ -1,0 +1,6 @@
+venv/
+.env
+chatbot.db
+rag_store/
+__pycache__/
+.streamlit/secrets.toml
